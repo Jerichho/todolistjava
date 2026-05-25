@@ -1,0 +1,21 @@
+[ {
+  "id" : 1,
+  "description" : "Create GitHub repository for Java Spring Boot assignment",
+  "category" : "devops"
+}, {
+  "id" : 2,
+  "description" : "Write README with run and test instructions",
+  "category" : "documentation"
+}, {
+  "id" : 3,
+  "description" : "Run unit tests before submission",
+  "category" : "testing"
+}, {
+  "id" : 4,
+  "description" : "Prepare short presentation",
+  "category" : "documentation"
+}, {
+  "id" : 6,
+  "description" : "Finish interview prep",
+  "category" : "school"
+} ]
